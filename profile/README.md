@@ -21,7 +21,7 @@ This is the organisation wide README for the Data and Modelling Infrastructure f
 - 📄 **[Upcoming Quarto Workshop at iEMSs 2026](https://iat-dml.github.io/news/2026-06-iemss-workshop.html)** <sub>12 Jul 2026</sub>
 - 📄 **[DML at Barcamp Open Science 2026](https://iat-dml.github.io/news/2026-06-barcamp-openscience.html)** <sub>10 Jun 2026</sub>
 
-<sub>Last updated: 2026-12-20 11:31 UTC</sub>
+<sub>Last updated: 2026-12-21 14:02 UTC</sub>
 <!-- NEWS-FEED:END -->
 
 ## 🔬 Projects
@@ -38,7 +38,7 @@ This is the organisation wide README for the Data and Modelling Infrastructure f
 - 🔧 **[A how-to guide for Policy Labs](https://iat-dml.github.io/projects/policy-lab-guide.html)**
   The Policy Lab Guide is a work-in-progress project to guide researchers and practitioners in the development of Policy Labs for Agri-environmental Measures w...
 
-<sub>Last updated: 2026-12-20 11:31 UTC</sub>
+<sub>Last updated: 2026-12-21 14:02 UTC</sub>
 <!-- PROJECTS-FEED:END -->
 
 ## ✉️ Get in Touch
